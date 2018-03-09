@@ -149,10 +149,15 @@
 23.项目推广：https://ccdspread.ppdai.com/promotion/login.html
 
  24:双十一活动：http://mobiccdai.ppdai.com/double/eleven.html
+
      双十一CPA链接：https://m.ppdai.com/act/cpa/?source=ccdwechat 
- 25.自动还款链接：https://mobiccdai.ppdaicdn.com/source/discount/discount.html   
+
+ 25.自动还款链接：https://mobiccdai.ppdaicdn.com/source/discount/discount.html  
+ 
    致客户的一封信：https://mobiccdai.ppdaicdn.com/source/discount/Aletter.html
+
 26:信用精灵预报名活动：https://mobiccdai.ppdai.com/CreditSign/signup.html
+
 27:
  曹操贷banner:
 
@@ -172,5 +177,22 @@
 
     http://mcredit.ppdai.com/report/CreditNP.html
 
-后台：https://backendfat.ayokredit.id/#/login
+28：后台：https://backendfat.ayokredit.id/#/login
+
+
+29： 完整报告 https://mcredit.ppdai.com/BankCredit/Complete.html 
+
+帮助中心 https://mcredit.ppdai.com/BankCredit/Help.html 
+
+帮助中心（其他贷款） https://mcredit.ppdai.com/BankCredit/HelpLoans.html 
+
+帮助中心（信用卡中心） https://mcredit.ppdai.com/BankCredit/HelpAccounts.html 
+
+帮助中心（信息解读） https://mcredit.ppdai.com/BankCredit/Explain.html?type= 
+
+查询流程:https://mcredit.ppdai.com/BankCredit/Process.html 
+
+征信原因:https://mcredit.ppdai.com/BankCredit/Reason.html 
+
+跳转空白页:https://mcredit.ppdai.com/BankCredit/blank.html 
 
